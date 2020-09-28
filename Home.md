@@ -1,1 +1,1 @@
-Welcome to the 4314 wiki!
+Welcome to Campus Covid Tracker wiki!
